@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#fff4f5" />
+    <title>Sebuah Pesan Untukmu</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <div class="floating-heart heart-one" aria-hidden="true">♥</div>
+      <div class="floating-heart heart-two" aria-hidden="true">♥</div>
+      <div class="floating-heart heart-three" aria-hidden="true">♥</div>
+
+      <section class="letter-card" aria-label="Pesan permintaan maaf">
+        <div class="topline">
+          <span class="tiny-heart" aria-hidden="true">♥</span>
+          <span>SEBUAH PESAN UNTUKMU</span>
+          <span class="tiny-heart" aria-hidden="true">♥</span>
+        </div>
+
+        <div class="progress-track" aria-hidden="true">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+
+        <div class="slides" aria-live="polite">
+          <article class="slide active">
+            <div class="illustration" aria-hidden="true">💌</div>
+            <p class="eyebrow"></p>
+            <h1>Hai Nay, Baca ini Sebentar Ya.</h1>
+            <p class="message">Apapun yang nay baca di slide selanjutnya, alip harap setelah ini hubungan kita baik baik aja..</p>
+          </article>
+
+          <article class="slide">
+            <div class="illustration" aria-hidden="true">🌷</div>
+            <p class="eyebrow"></p>
+            <h2>I apologize for all the mistakes that have made you sad..</h2>
+            <p class="message">Mungkin nay bosen selalu dihadiahi kata maaf, tapi cuma itu yang alip bisa.</p>
+          </article>
+
+          <article class="slide final-slide">
+            <div class="illustration" aria-hidden="true">🤍</div>
+            <p class="eyebrow">Dari hati</p>
+            <h2>I'm sorry for...</h2>
+            <p class="message"> Alip ga mau panjang lebar, alip cuma minta nay buat keluarin semua keluhan nay dari semua sikap alip yang buat nay begini selain alip diem. alip diem mungkin emng udah susah buat diubah tapi alip bakal usahain lagi, kadang orang kalo udah terlalu cape pasti milih buat diem apalagi kalo sekali ngomong cuma bikin sakit hati  dan buat apa cape cape ngomong kalo ujungya gabakal didenger dan selalu diulang? alip cape sbenernnya tapi alip gamau ngelepas nay, so semua keputusan ini da di diri nay, alip udah nyerahin semuanya ke nay.</p>
+
+            <fieldset class="reply-options">
+              <legend>Pilih balasan (opsional)</legend>
+              <label class="custom-reply-label" for="customReply">Tulis balasan sendiri</label>
+              <textarea id="customReply" rows="3" placeholder="Tulis balasanmu di sini..." aria-label="Tulis balasan sendiri" aria-describedby="replyRequirement"></textarea>
+              <p class="reply-requirement" id="replyRequirement">Minimal 100 karakter untuk mengirim balasan.</p>
+              <a class="reply-link custom-link is-disabled" id="customReplyLink" href="#" target="_blank" rel="noopener noreferrer" aria-disabled="true" tabindex="-1">Kirim balasan sendiri lewat WhatsApp</a>
+            </fieldset>
+
+            <p class="small-note">Balasan akan terbuka di WhatsApp dan bisa kamu ubah sebelum dikirim.</p>
+          </article>
+        </div>
+
+        <div class="controls">
+          <button class="nav-button back-button" id="backButton" type="button" aria-label="Slide sebelumnya" disabled>←</button>
+          <span class="slide-count" id="slideCount">01 <span>/</span> 03</span>
+          <button class="nav-button next-button" id="nextButton" type="button" aria-label="Slide berikutnya">Lanjut <span>→</span></button>
+        </div>
+      </section>
+      <p class="footer-note">dibuat dengan sepenuh hati <span aria-hidden="true">♡</span></p>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
